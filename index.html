@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Ball Store</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <img src="imagenes/encabezado.jpg" high=600px alt="Dragon Ball Logo" class="logo">
+        <h1>Dragon Ball Store</h1>
+    </header>
+
+    <nav class="lateral">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Catálogo Z</a></li>
+            <li><a href="#">Saga GT</a></li>
+            <li><a href="#">Dragon Ball Super</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Formulario de Compra</h2>
+        <form action="procesar.php" method="post">
+            <fieldset>
+                <legend>Datos del comprador</legend>
+                <label for="cedula">Cédula:</label>
+                <input type="text" id="cedula" name="cedula" pattern="[0-9]+" required><br>
+
+                <label for="nombre">Apellidos y Nombres:</label>
+                <input type="text" id="nombre" name="nombre" required><br>
+
+                <label for="fecha">Fecha de compra:</label>
+                <input type="date" id="fecha" name="fecha" required><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tabla de productos</legend>
+                <table>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <select name="producto1" required>
+                                <option value="">--Seleccione--</option>
+                                <option value="12.50">Camiseta Goku</option>
+                                <option value="8.75">Gorra Vegeta</option>
+                                <option value="15.80">Pantalón Saiyajin</option>
+                                <option value="6.25">Bufanda Kame</option>
+                                <option value="10.20">Zapatos Nimbus</option>
+                            </select>
+                        </td>
+                        <td><input type="number" name="cantidad1" min="1" required></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <select name="producto2" required>
+                                <option value="">--Seleccione--</option>
+                                <option value="12.50">Camiseta Goku</option>
+                                <option value="8.75">Gorra Vegeta</option>
+                                <option value="15.80">Pantalón Saiyajin</option>
+                                <option value="6.25">Bufanda Kame</option>
+                                <option value="10.20">Zapatos Nimbus</option>
+                            </select>
+                        </td>
+                        <td><input type="number" name="cantidad2" min="1" required></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <select name="producto3" required>
+                                <option value="">--Seleccione--</option>
+                                <option value="12.50">Camiseta Goku</option>
+                                <option value="8.75">Gorra Vegeta</option>
+                                <option value="15.80">Pantalón Saiyajin</option>
+                                <option value="6.25">Bufanda Kame</option>
+                                <option value="10.20">Zapatos Nimbus</option>
+                            </select>
+                        </td>
+                        <td><input type="number" name="cantidad3" min="1" required></td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <div class="botones">
+                <button type="submit">Procesar Compra</button>
+                <button type="reset">Cancelar Compra</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Dragon Ball Store - Desarrollado por Danny</p>
+    </footer>
+</body>
+</html>

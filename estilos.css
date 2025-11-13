@@ -1,0 +1,102 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #fbe9e7;
+}
+
+header {
+    background: linear-gradient(90deg, #ff9800, #f44336);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+.lateral {
+    float: left;
+    width: 20%;
+    background-color: #ffcc80;
+    height: 100vh;
+    padding: 15px;
+}
+
+.lateral ul {
+    list-style: none;
+    padding: 0;
+}
+
+.lateral a {
+    display: block;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.lateral a:hover {
+    background: #f57c00;
+    color: white;
+}
+
+main {
+    margin-left: 22%;
+    padding: 20px;
+    background-color: #fff3e0;
+    min-height: 100vh;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 2px solid #f57c00;
+    padding: 10px;
+    text-align: center;
+}
+
+fieldset {
+    border: 2px solid #ff9800;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-color: #fffde7;
+}
+
+legend {
+    font-weight: bold;
+    color: #e65100;
+}
+
+.botones {
+    text-align: center;
+}
+
+button {
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #d32f2f;
+}
+
+footer {
+    background: #f44336;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
